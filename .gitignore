@@ -8,3 +8,6 @@ output/
 *.out
 *.err
 /makefile.local
+/oed_batch_job.sh
+/more_than_3_meanings.txt
+/matrix_analysis.txt
