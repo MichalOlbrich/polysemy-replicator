@@ -1,0 +1,39 @@
+------data_2--thr:0.0001---
+cooperation: 0.49
+competition: 0.33
+predation: 0.18
+commensalism: 0.0029
+
+------data_3--thr:0.0001---
+cooperation: 0.45
+predation: 0.43
+competition: 0.12
+
+------data_2--thr:0.001---
+cooperation: 0.48
+competition: 0.32
+predation: 0.16
+commensalism: 0.02
+amensalism: 0.017
+neutralism: 0.0014
+
+------data_3--thr:0.001---
+cooperation: 0.45
+predation: 0.42
+competition: 0.13
+
+------data_2--thr:0.01---
+cooperation: 0.39
+competition: 0.25
+commensalism: 0.15
+amensalism: 0.12
+predation: 0.049
+neutralism: 0.043
+
+------data_3--thr:0.01---
+cooperation: 0.47
+predation: 0.31
+competition: 0.17
+commensalism: 0.026
+amensalism: 0.017
+neutralism: 0.0047

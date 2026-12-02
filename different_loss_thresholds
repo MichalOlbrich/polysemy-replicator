@@ -1,0 +1,73 @@
+loss = 0.005
+
+clear_data_2 1295 > 822
+clear_data_2 1295 > 93 !!
+clear_data_3 711 > 487
+clear_data_3 711 > 23 !!
+
+------data_2-----
+mutualism: 0.43
+dominance: 0.37
+competition: 0.18
+commensalism: 0.022
+
+------data_3-----
+dominance: 0.43
+mutualism: 0.3
+competition: 0.26
+---------------------------------------
+loss = 0.01
+
+clear_data_2 1295 > 822
+clear_data_2 1295 > 228
+clear_data_3 711 > 487
+clear_data_3 711 > 84
+
+------data_2-----
+mutualism: 0.46
+competition: 0.27
+dominance: 0.26
+commensalism: 0.0088
+
+------data_3-----
+dominance: 0.5
+mutualism: 0.35
+competition: 0.15
+
+-----------------------------------------------------------
+loss = 0.05
+
+clear_data_2 1295 > 822 ["sum"] > 0.999
+clear_data_2 1295 > 696 ["loss"] < loss
+clear_data_3 711 > 487
+clear_data_3 711 > 424
+
+------data_2-----
+mutualism: 0.49
+competition: 0.33
+dominance: 0.18
+commensalism: 0.0029
+
+------data_3-----
+mutualism: 0.45
+dominance: 0.43
+competition: 0.12
+
+-----------------------------------------------
+loss = 0.1
+
+clear_data_2 1295 > 822
+clear_data_2 1295 > 783
+clear_data_3 711 > 487
+clear_data_3 711 > 477
+
+------data_2-----
+mutualism: 0.51
+competition: 0.32
+dominance: 0.17
+commensalism: 0.0026
+
+------data_3-----
+mutualism: 0.45
+dominance: 0.42
+competition: 0.12
